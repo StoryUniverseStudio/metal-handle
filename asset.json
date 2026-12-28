@@ -1,0 +1,20 @@
+{
+  "$schema": "https://raw.githubusercontent.com/StoryUniverseStudio/asset-format/v1.0.0/asset.schema.json",
+  "schema": 1,
+  "name": "metal-handle",
+  "title": "Metal handle",
+  "description": "One adjustable handle for Blender, for chests, drawers, doors and gates.",
+  "version": "1.0.1",
+  "type": "model",
+  "license": "CC0-1.0",
+  "repository": "https://github.com/StoryUniverseStudio/metal-handle",
+  "blender": {
+    "tested": "5.3"
+  },
+  "dependencies": {
+    "build": {
+      "StoryUniverseStudio/metal-bar": "1.0.1",
+      "StoryUniverseStudio/metal-strap": "1.2.1"
+    }
+  }
+}
