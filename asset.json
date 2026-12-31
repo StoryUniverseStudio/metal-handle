@@ -1,20 +1,96 @@
 {
-  "$schema": "https://raw.githubusercontent.com/StoryUniverseStudio/asset-format/v1.3.0/asset.schema.json",
+  "$schema": "https://raw.githubusercontent.com/StoryUniverseStudio/asset-format/v1.7.1/asset.schema.json",
   "schema": 1,
   "name": "metal-handle",
   "title": "Metal handle",
   "description": "One adjustable handle for Blender, for chests, drawers, doors and gates.",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "type": "model",
   "license": "CC0-1.0",
   "repository": "https://github.com/StoryUniverseStudio/metal-handle",
   "tags": ["chest", "door", "drawer", "handle", "hardware", "iron", "metalwork"],
   "thumbnail": "images/thumbnail.jpg",
   "blender": {"tested": "5.3"},
-  "dependencies": {
-    "open": {"StoryUniverseStudio/metal-bar": "1.0.2", "StoryUniverseStudio/metal-strap": "1.3.0"},
-    "build": {"StoryUniverseStudio/metal-bar": "1.0.2", "StoryUniverseStudio/metal-strap": "1.3.0"}
-  },
+  "dependencies": {"open": {"StoryUniverseStudio/metal-bar": "1.1.0", "StoryUniverseStudio/metal-strap": "1.4.0"}},
+  "presets": [
+    {"id": "chest-handle-100", "name": "Chest handle 100", "offer": {"kind": "node_group", "name": "Metal handle"}, "settings": {"Seed": 1}},
+    {
+      "id": "chest-handle-160",
+      "name": "Chest handle 160",
+      "offer": {"kind": "node_group", "name": "Metal handle"},
+      "settings": {
+        "Seed": 2,
+        "Length": 0.16,
+        "Height": 0.065,
+        "Corner radius": 0.025,
+        "Bar width": 0.013,
+        "Plate length": 0.085,
+        "Plate width": 0.03,
+        "Plate thickness": 0.0035,
+        "Tip length": 0.035,
+        "Hole size": 0.006,
+        "Hole margin": 0.042
+      }
+    },
+    {
+      "id": "drawer-handle-70",
+      "name": "Drawer handle 70",
+      "offer": {"kind": "node_group", "name": "Metal handle"},
+      "settings": {
+        "Seed": 3,
+        "Length": 0.07,
+        "Height": 0.032,
+        "Corner radius": 0.016,
+        "Bar width": 0.006,
+        "Plate length": 0.036,
+        "Plate width": 0.014,
+        "Plate thickness": 0.0015,
+        "Plate end": "Rounded",
+        "Hole size": 0.0035,
+        "Hole margin": 0.009
+      }
+    },
+    {
+      "id": "door-pull-140",
+      "name": "Door pull 140",
+      "offer": {"kind": "node_group", "name": "Metal handle"},
+      "settings": {
+        "Seed": 4,
+        "Style": "Fixed",
+        "Plate end": "Rounded",
+        "Holes": 2,
+        "Length": 0.14,
+        "Height": 0.045,
+        "Corner radius": 0.018,
+        "Bar width": 0.01,
+        "Plate length": 0.075,
+        "Plate width": 0.026,
+        "Hole margin": 0.011
+      }
+    },
+    {
+      "id": "twisted-door-pull-220",
+      "name": "Twisted door pull 220",
+      "offer": {"kind": "node_group", "name": "Metal handle"},
+      "settings": {
+        "Seed": 5,
+        "Style": "Fixed",
+        "Plate end": "Rounded",
+        "Holes": 2,
+        "Length": 0.22,
+        "Height": 0.055,
+        "Section": "Square",
+        "Bar width": 0.013,
+        "Swell": 0.0,
+        "Twists": 3.0,
+        "Plate length": 0.09,
+        "Plate width": 0.032,
+        "Plate thickness": 0.003,
+        "Hole size": 0.006,
+        "Hole margin": 0.013
+      }
+    }
+  ],
   "interface": {
     "offers": [
       {
@@ -164,41 +240,7 @@
         "attributes": ["UVMap", "cavity", "wear"]
       },
       {"name": "Metal handle", "kind": "object", "file": "Metal handle.blend"}
-    ],
-    "ready_made": [
-      {
-        "file": "Metal handle - Hero.blend",
-        "level": "Hero",
-        "items": [
-          {"name": "Chest handle 100", "size": [0.1757, 0.116, 0.0148]},
-          {"name": "Chest handle 160", "size": [0.2649, 0.1585, 0.0211]},
-          {"name": "Door pull 140", "size": [0.1664, 0.075, 0.0516]},
-          {"name": "Drawer handle 70", "size": [0.1198, 0.0719, 0.0094]},
-          {"name": "Twisted door pull 220", "size": [0.2517, 0.09, 0.0639]}
-        ]
-      },
-      {
-        "file": "Metal handle - Standard.blend",
-        "level": "Standard",
-        "items": [
-          {"name": "Chest handle 100", "size": [0.1757, 0.1158, 0.0147]},
-          {"name": "Chest handle 160", "size": [0.2649, 0.1582, 0.0211]},
-          {"name": "Door pull 140", "size": [0.1664, 0.075, 0.0514]},
-          {"name": "Drawer handle 70", "size": [0.1198, 0.0718, 0.0094]},
-          {"name": "Twisted door pull 220", "size": [0.2517, 0.09, 0.0638]}
-        ]
-      },
-      {
-        "file": "Metal handle - Background.blend",
-        "level": "Background",
-        "items": [
-          {"name": "Chest handle 100", "size": [0.1757, 0.1153, 0.0145]},
-          {"name": "Chest handle 160", "size": [0.2649, 0.1573, 0.0208]},
-          {"name": "Door pull 140", "size": [0.166, 0.075, 0.0502]},
-          {"name": "Drawer handle 70", "size": [0.1198, 0.0715, 0.0094]},
-          {"name": "Twisted door pull 220", "size": [0.252, 0.09, 0.0612]}
-        ]
-      }
     ]
-  }
+  },
+  "movement": [{"offer": {"kind": "node_group", "name": "Metal handle"}, "setting": "Swing", "kind": "turn"}]
 }
